@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dr. Roger Long — Proposed LinkedIn Profile Update</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #f4f2ee;
+    color: #191919;
+    padding: 24px 16px;
+  }
+  .wrap {
+    max-width: 920px;
+    margin: 0 auto;
+  }
+  .card {
+    background: #ffffff;
+    border: 1px solid #e0dfdc;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  .banner {
+    height: 148px;
+    background: linear-gradient(125deg, #0b1f3a 0%, #143d6b 55%, #1e6091 100%);
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .banner-brand {
+    color: rgba(255,255,255,0.92);
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+  .draft-pill {
+    background: rgba(255,255,255,0.16);
+    border: 1px solid rgba(255,255,255,0.35);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 5px 11px;
+    border-radius: 999px;
+    letter-spacing: 0.04em;
+  }
+  .profile-body {
+    padding: 0 28px 26px 28px;
+  }
+  .avatar {
+    width: 118px;
+    height: 118px;
+    border-radius: 50%;
+    background: #0a66c2;
+    border: 4px solid #ffffff;
+    margin-top: -64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  }
+  .top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 12px;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .name {
+    font-size: 26px;
+    font-weight: 700;
+    color: #191919;
+    line-height: 1.2;
+  }
+  .headline {
+    font-size: 16px;
+    color: #191919;
+    line-height: 1.45;
+    margin-top: 6px;
+    max-width: 630px;
+  }
+  .meta {
+    font-size: 13.5px;
+    color: #666666;
+    margin-top: 8px;
+  }
+  .meta a {
+    color: #0a66c2;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .affil {
+    min-width: 200px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #191919;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 4px;
+  }
+  .affil-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .badge-sq {
+    width: 26px;
+    height: 26px;
+    border-radius: 5px;
+    background: #eef3f8;
+    color: #0a66c2;
+    font-size: 11px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .btn-primary {
+    background: #0a66c2;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 7px 18px;
+    border-radius: 999px;
+  }
+  .btn-outline {
+    background: #ffffff;
+    color: #0a66c2;
+    border: 1.5px solid #0a66c2;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 6px 18px;
+    border-radius: 999px;
+  }
+  .section {
+    padding: 22px 28px;
+  }
+  .section-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #191919;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .tag-updated {
+    font-size: 11px;
+    font-weight: 600;
+    color: #057642;
+    background: #e6f4ea;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .tag-optional {
+    font-size: 11px;
+    font-weight: 600;
+    color: #8a5300;
+    background: #fef3c7;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .about-text {
+    font-size: 14.5px;
+    line-height: 1.62;
+    color: #262626;
+  }
+  .entry {
+    display: flex;
+    gap: 14px;
+    padding: 14px 0;
+    border-top: 1px solid #ecebe8;
+  }
+  .entry:first-of-type {
+    border-top: none;
+    padding-top: 4px;
+  }
+  .entry-logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    background: #eef3f8;
+    color: #0b1f3a;
+    font-weight: 700;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .entry-role {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: #191919;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .entry-org {
+    font-size: 14px;
+    color: #191919;
+    margin-top: 2px;
+  }
+  .entry-dates {
+    font-size: 13px;
+    color: #666666;
+    margin-top: 2px;
+  }
+  .entry-desc {
+    font-size: 13.8px;
+    line-height: 1.52;
+    color: #333333;
+    margin-top: 8px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <div class="banner">
+      <div class="banner-brand">CPAXIOM · AI-DRIVEN KNOWLEDGE MANAGEMENT SYSTEMS</div>
+      <div class="draft-pill">PROPOSED UPDATE PREVIEW</div>
+    </div>
+    <div class="profile-body">
+      <div class="avatar">RL</div>
+      <div class="top-row">
+        <div>
+          <div class="name">Dr. Roger Long</div>
+          <div class="headline">Dr. Roger Long · Founder, CPAxiom · AI-driven knowledge management systems for businesses · Doctor of Computer Science (Big Data Analytics)</div>
+          <div class="meta">Greater Houston, Texas · <a href="https://docrogerlong-beep.github.io/cpaxiom-website/">cpaxiom.com</a> · 238 followers · 190+ connections</div>
+          <div class="actions">
+            <div class="btn-primary">Message</div>
+            <div class="btn-outline">Visit website</div>
+          </div>
+        </div>
+        <div class="affil">
+          <div class="affil-item"><div class="badge-sq">CP</div><span>CPAxiom</span></div>
+          <div class="affil-item"><div class="badge-sq">CTU</div><span>Colorado Technical University</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card section">
+    <div class="section-title">About <span class="tag-updated">Rewritten</span></div>
+    <div class="about-text">
+      I'm focused on CPAxiom, my company that builds custom, AI-driven knowledge management systems for businesses. Before that, as co-founder and technical architect at Brainium, I designed and delivered production AI integration platforms, enterprise knowledge graphs, governed multi-agent systems, and Microsoft cloud and ERP solutions for clients. My background combines a Doctor of Computer Science in Big Data Analytics with years as a controller and Director of Data & Analytics, so I translate AI into practical results business owners can use and keep running themselves.
+    </div>
+  </div>
+
+  <div class="card section">
+    <div class="section-title">Experience</div>
+    <div class="entry">
+      <div class="entry-logo">CP</div>
+      <div>
+        <div class="entry-role">Founding Member / Solutions Architect <span class="tag-updated">Refreshed</span></div>
+        <div class="entry-org">CPAxiom</div>
+        <div class="entry-dates">Feb 2022 – Present · Greater Houston</div>
+        <div class="entry-desc">Building custom, AI-driven knowledge management systems (KMS) for businesses and developing a consultant delivery platform grounded in UAF 1.3, PCF, and production AI workflows.</div>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="entry-logo">BR</div>
+      <div>
+        <div class="entry-role">Co-Founder & Technical Architect <span class="tag-optional">Optional — confirm title & dates</span></div>
+        <div class="entry-org">Brainium</div>
+        <div class="entry-dates">Past Experience (Exited)</div>
+        <div class="entry-desc">Architected and delivered multi-tenant MCP integration gateways, enterprise knowledge graphs, governed multi-agent operations, and Microsoft Dynamics 365 / Azure solutions for business clients.</div>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="entry-logo">EL</div>
+      <div>
+        <div class="entry-role">Director of Data & Analytics · Information Analytics Manager · Controller</div>
+        <div class="entry-org">Elementia USA / Maxitile</div>
+        <div class="entry-dates">2009 – 2022</div>
+        <div class="entry-desc">Led finance controllership, business intelligence, predictive analytics, AI/ML initiatives, and robotic process automation.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card section">
+    <div class="section-title">Education</div>
+    <div class="entry">
+      <div class="entry-logo">CTU</div>
+      <div>
+        <div class="entry-role">Colorado Technical University <span class="tag-updated">"Just completed!" removed</span></div>
+        <div class="entry-org">Doctor of Computer Science, Concentration in Big Data Analytics</div>
+        <div class="entry-dates">2017 – 2020</div>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="entry-logo">KG</div>
+      <div>
+        <div class="entry-role">Keller Graduate School of Management</div>
+        <div class="entry-org">MBA (Information Systems) · Master of Finance & Accounting · Master Certificate in BI & Analytics</div>
+        <div class="entry-dates">2007 – 2017</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
