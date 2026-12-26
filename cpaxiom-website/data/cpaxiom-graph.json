@@ -1,0 +1,251 @@
+{
+  "title": "CPAxiom Knowledge Architecture",
+  "nodes": [
+    {
+      "id": "uaf",
+      "label": "UAF 1.3",
+      "category": "Enterprise Architecture",
+      "description": "Unified Architecture Framework 1.3 provides the viewpoint structure CPAxiom uses to keep strategy, operations, resources, and standards in one governed model."
+    },
+    {
+      "id": "uaf-ops",
+      "label": "Operational Architecture",
+      "category": "Enterprise Architecture",
+      "description": "Describes how work is performed across roles, activities, and operational exchanges so process and system views stay aligned."
+    },
+    {
+      "id": "uaf-res",
+      "label": "Resource Architecture",
+      "category": "Enterprise Architecture",
+      "description": "Maps the systems, data stores, and platforms that carry operational work, including ERP, field service, and knowledge stores."
+    },
+    {
+      "id": "uaf-strat",
+      "label": "Strategic View",
+      "category": "Enterprise Architecture",
+      "description": "Connects owner outcomes and capability goals to the architecture so a knowledge system is judged by the decisions it improves."
+    },
+    {
+      "id": "uaf-std",
+      "label": "Standards Traceability",
+      "category": "Enterprise Architecture",
+      "description": "Keeps architecture elements traceable to named standards, including UAF 1.3 and APQC PCF, rather than informal local labels."
+    },
+    {
+      "id": "pcf",
+      "label": "APQC PCF v8.0",
+      "category": "Process Classification",
+      "description": "The Process Classification Framework supplies a shared process language so knowledge graphs can be organized by how the business actually runs."
+    },
+    {
+      "id": "pcf-strategy",
+      "label": "Develop Vision and Strategy",
+      "category": "Process Classification",
+      "description": "PCF category covering direction-setting, performance measures, and the decisions owners need from a governed knowledge base."
+    },
+    {
+      "id": "pcf-deliver",
+      "label": "Deliver Products and Services",
+      "category": "Process Classification",
+      "description": "PCF category for the operating work that field, service, and delivery teams execute and that AI assistants must read accurately."
+    },
+    {
+      "id": "pcf-customer",
+      "label": "Manage Customer Service",
+      "category": "Process Classification",
+      "description": "PCF category for customer commitments, service recovery, and the records that must stay consistent across CRM and field operations."
+    },
+    {
+      "id": "pcf-finance",
+      "label": "Manage Financial Resources",
+      "category": "Process Classification",
+      "description": "PCF category for accounting, control, and reporting processes that give owners a financial view of architecture and automation choices."
+    },
+    {
+      "id": "spem",
+      "label": "SPEM 2.0",
+      "category": "Methodology",
+      "description": "Software and Systems Process Engineering Metamodel 2.0 structures method content, delivery processes, work products, and practitioner roles."
+    },
+    {
+      "id": "spem-content",
+      "label": "Method Content",
+      "category": "Methodology",
+      "description": "Reusable method elements — tasks, techniques, and guidance — that consultants can apply without rewriting the delivery approach for every client."
+    },
+    {
+      "id": "spem-process",
+      "label": "Delivery Process",
+      "category": "Methodology",
+      "description": "The ordered engagement path from discovery through governed deployment, including scope audit and necessity review."
+    },
+    {
+      "id": "spem-work",
+      "label": "Work Products",
+      "category": "Methodology",
+      "description": "The artifacts an engagement produces: graph schemas, policy bundles, connector contracts, and explorer views."
+    },
+    {
+      "id": "spem-role",
+      "label": "Practitioner Roles",
+      "category": "Methodology",
+      "description": "Defines who owns architecture, controls, and client decisions so AI-assisted delivery stays accountable to a named practitioner."
+    },
+    {
+      "id": "kms",
+      "label": "Governed Knowledge Base",
+      "category": "Knowledge Management",
+      "description": "The AI-connected knowledge base that gives teams and assistants one controlled place to read policy, process, and operating facts."
+    },
+    {
+      "id": "kms-graph",
+      "label": "Named Knowledge Graph",
+      "category": "Knowledge Management",
+      "description": "A queryable named graph that stores a bounded subject area so retrieval stays scoped, explainable, and separable by client or domain."
+    },
+    {
+      "id": "kms-policy",
+      "label": "Policy Bundle",
+      "category": "Knowledge Management",
+      "description": "A versioned policy package whose integrity can be checked, including SHA-256 verification, before assistants are allowed to rely on it."
+    },
+    {
+      "id": "kms-truth",
+      "label": "Source of Truth",
+      "category": "Knowledge Management",
+      "description": "The governed record that owners, staff, and AI assistants are expected to consult instead of conflicting local copies."
+    },
+    {
+      "id": "kms-explorer",
+      "label": "Visual Explorer",
+      "category": "Knowledge Management",
+      "description": "An interactive view of the graph estate so practitioners can inspect nodes, relationships, and neighborhood context without writing queries."
+    },
+    {
+      "id": "kms-estate",
+      "label": "Graph Estate",
+      "category": "Knowledge Management",
+      "description": "The multi-database, multi-graph store — designed on Azure PostgreSQL and Apache AGE — that holds the enterprise knowledge architecture."
+    },
+    {
+      "id": "ai-mcp",
+      "label": "MCP Gateway",
+      "category": "AI Agent Operations",
+      "description": "A multi-tenant gateway that exposes approved tools so assistants such as ChatGPT, Claude, and Grok can reach live business systems safely."
+    },
+    {
+      "id": "ai-oauth",
+      "label": "Per-Client OAuth",
+      "category": "AI Agent Operations",
+      "description": "OAuth 2.0 isolation for each client connection, paired with secret storage that keeps one tenant's credentials apart from another's."
+    },
+    {
+      "id": "ai-journal",
+      "label": "Write Journal",
+      "category": "AI Agent Operations",
+      "description": "A record of assistant-initiated writes so operators can review what changed in a live system and why."
+    },
+    {
+      "id": "ai-guard",
+      "label": "Safety Guardrails",
+      "category": "AI Agent Operations",
+      "description": "Hard limits on tool use, write scope, and data exposure so an assistant cannot treat a production system as an open workspace."
+    },
+    {
+      "id": "ai-assist",
+      "label": "Assistant Connector",
+      "category": "AI Agent Operations",
+      "description": "The controlled path from an AI assistant to Business Central, Field Service, Microsoft 365, Azure, and the knowledge graph."
+    },
+    {
+      "id": "ai-tools",
+      "label": "Tool Catalog",
+      "category": "AI Agent Operations",
+      "description": "The governed set of callable tools — more than 330 in the production gateway — that define what an assistant may read or change."
+    },
+    {
+      "id": "adv-finance",
+      "label": "Controller Perspective",
+      "category": "Advisory Domains",
+      "description": "The finance and control lens CPAxiom brings to architecture: cost, accountability, and whether a system improves an owner's decision."
+    },
+    {
+      "id": "adv-workshop",
+      "label": "Owner Workshop",
+      "category": "Advisory Domains",
+      "description": "Hands-on sessions for Houston business owners that connect AI to the tools already in use, on a budget a small firm can sustain."
+    },
+    {
+      "id": "adv-bilingual",
+      "label": "Bilingual Delivery",
+      "category": "Advisory Domains",
+      "description": "Engagements and workshops delivered in English and Spanish for Greater Houston and The Woodlands teams."
+    },
+    {
+      "id": "adv-azure",
+      "label": "Lean Azure Hosting",
+      "category": "Advisory Domains",
+      "description": "A small-business hosting pattern for an MVP connector, kept in the range of about $35 to $45 per month on Azure."
+    },
+    {
+      "id": "adv-field",
+      "label": "Field Service Connector",
+      "category": "Advisory Domains",
+      "description": "A live AI connector validated across operational Dynamics 365 Field Service tables, including work orders, bookings, and functional locations."
+    }
+  ],
+  "links": [
+    { "source": "uaf", "target": "uaf-ops", "label": "defines" },
+    { "source": "uaf", "target": "uaf-res", "label": "defines" },
+    { "source": "uaf", "target": "uaf-strat", "label": "defines" },
+    { "source": "uaf", "target": "uaf-std", "label": "requires" },
+    { "source": "uaf-std", "target": "pcf", "label": "aligns with" },
+    { "source": "uaf-ops", "target": "pcf-deliver", "label": "maps to" },
+    { "source": "uaf-ops", "target": "pcf-customer", "label": "maps to" },
+    { "source": "uaf-res", "target": "kms-estate", "label": "hosts" },
+    { "source": "uaf-res", "target": "ai-mcp", "label": "includes" },
+    { "source": "uaf-strat", "target": "pcf-strategy", "label": "informs" },
+    { "source": "uaf-strat", "target": "adv-finance", "label": "judged by" },
+    { "source": "pcf", "target": "pcf-strategy", "label": "classifies" },
+    { "source": "pcf", "target": "pcf-deliver", "label": "classifies" },
+    { "source": "pcf", "target": "pcf-customer", "label": "classifies" },
+    { "source": "pcf", "target": "pcf-finance", "label": "classifies" },
+    { "source": "pcf-finance", "target": "adv-finance", "label": "supports" },
+    { "source": "pcf-deliver", "target": "adv-field", "label": "operationalized by" },
+    { "source": "pcf-customer", "target": "adv-field", "label": "served through" },
+    { "source": "spem", "target": "spem-content", "label": "structures" },
+    { "source": "spem", "target": "spem-process", "label": "structures" },
+    { "source": "spem", "target": "spem-work", "label": "structures" },
+    { "source": "spem", "target": "spem-role", "label": "structures" },
+    { "source": "spem-process", "target": "kms", "label": "delivers" },
+    { "source": "spem-work", "target": "kms-policy", "label": "produces" },
+    { "source": "spem-work", "target": "kms-explorer", "label": "produces" },
+    { "source": "spem-content", "target": "pcf", "label": "references" },
+    { "source": "spem-role", "target": "adv-finance", "label": "includes" },
+    { "source": "kms", "target": "kms-graph", "label": "contains" },
+    { "source": "kms", "target": "kms-truth", "label": "establishes" },
+    { "source": "kms", "target": "kms-policy", "label": "governed by" },
+    { "source": "kms-estate", "target": "kms-graph", "label": "stores" },
+    { "source": "kms-graph", "target": "kms-explorer", "label": "shown in" },
+    { "source": "kms-policy", "target": "kms-truth", "label": "constrains" },
+    { "source": "kms-truth", "target": "ai-assist", "label": "read by" },
+    { "source": "kms", "target": "uaf", "label": "organized by" },
+    { "source": "ai-mcp", "target": "ai-tools", "label": "exposes" },
+    { "source": "ai-mcp", "target": "ai-oauth", "label": "isolates with" },
+    { "source": "ai-mcp", "target": "ai-journal", "label": "records through" },
+    { "source": "ai-mcp", "target": "ai-guard", "label": "constrained by" },
+    { "source": "ai-mcp", "target": "ai-assist", "label": "serves" },
+    { "source": "ai-assist", "target": "adv-field", "label": "connects" },
+    { "source": "ai-assist", "target": "kms-estate", "label": "queries" },
+    { "source": "ai-guard", "target": "kms-policy", "label": "enforces" },
+    { "source": "ai-oauth", "target": "ai-guard", "label": "supports" },
+    { "source": "adv-field", "target": "adv-azure", "label": "hosted on" },
+    { "source": "adv-workshop", "target": "adv-bilingual", "label": "offered as" },
+    { "source": "adv-workshop", "target": "ai-assist", "label": "teaches" },
+    { "source": "adv-workshop", "target": "adv-azure", "label": "sizes" },
+    { "source": "adv-finance", "target": "pcf-finance", "label": "reviews" },
+    { "source": "adv-bilingual", "target": "kms", "label": "explains" },
+    { "source": "spem-process", "target": "ai-mcp", "label": "deploys" },
+    { "source": "uaf-std", "target": "spem", "label": "complements" }
+  ]
+}
